@@ -10,7 +10,7 @@ defmodule LogTee do
 
   def debug(item, tag) when is_binary(tag), do: tee_(item, tag, :debug)
   def info(item,  tag) when is_binary(tag), do: tee_(item, tag, :info)
-  def warn(item,  tag) when is_binary(tag), do: tee_(item, tag, :warn)
+  def warn(item,  tag) when is_binary(tag), do: tee_(item, tag, :warning)
   def error(item, tag) when is_binary(tag), do: tee_(item, tag, :error)
 
 end
